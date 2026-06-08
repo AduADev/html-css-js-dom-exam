@@ -1,0 +1,124 @@
+body {
+    display: flex;
+    justify-content: center;
+    background: mediumslateblue;
+}
+
+.main {
+    position: absolute;
+    top: 55px;
+}
+
+.container {
+    
+    justify-content: center;
+    text-align: center;
+
+}
+
+
+.container > .container__text {
+
+padding-bottom: 35px;
+padding-top: 35px;
+
+}
+
+.form__tasck {
+    display: flex;
+    justify-content: center;
+}
+
+
+input[type="text"] {
+  
+  border-radius: 10px;
+  background-color: yellow;
+  padding-top: 4px;
+  padding-bottom: 4px;
+ padding-left: 10px;
+  padding-right: 55px;
+  display: flex;
+  max-width: 430px;
+  
+  
+}
+
+
+input::placeholder {
+color: blue
+}
+
+.form__tasck .btn__add {
+    margin-left: 10px;
+    padding-left: 10px;
+    padding-right: 10px;
+    border-radius: 10px;
+    background-color: orange;
+    color: white;
+}
+
+.tasck__list {
+    margin-top: 50px;
+    
+    text-align: center;
+}
+
+/* .tasck__list .container {
+    border: 3px solid yellow;
+}
+ */
+.list {
+    margin-top: 40px;
+    border: 3px solid yellow;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    padding-left: 25px;
+    padding-right: 25px;
+}
+
+
+
+.first__tasck {
+    display: flex;
+    justify-content: center;
+  
+    
+}
+
+.second__tasck {
+    display: flex;
+    justify-content: center;
+    padding-top: 5px;
+}
+
+.third__tasck {
+    display: flex;
+    justify-content: center;
+    padding-top: 5px;
+}
+
+.four__tasck {
+    display: flex;
+    justify-content: center;
+    padding-top: 5px;
+}
+
+.checkbox__desc {
+    padding-left: 5px;
+}
+
+
+.tasck__btn {
+    margin-left: 5px;
+    padding-left: 5px;
+    padding-right: 5px;
+     border-radius: 10px;
+}
+
+.tasck__btn2 {
+    margin-left: 5px;
+      padding-left: 5px;
+    padding-right: 5px; 
+    border-radius: 10px;
+}

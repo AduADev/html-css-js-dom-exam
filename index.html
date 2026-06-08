@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./index.css">
+    <script src="./script.js" defer></script>
+    <title>Document</title>
+</head>
+<body>
+    <header class="header">
+        <h1 class="text"></h1>
+    </header>
+    <main class="main">
+        <section class="add_tasck">
+            <div class="container">
+            <h2 class="container__text"></h2>
+            <form class="form__tasck">
+            <input class="input__tasck" type="text" id="tascs" placeholder="Введите новую задачу">
+            <button class="btn__add">Добавить</button>
+            </form>
+        </div>
+        </section>
+        <section class="tasck__list">
+            <div class="tasck__list_container" id="tlc">
+                <p class="desc">Список задач</p>
+                    <ul class="list">
+                        <li class="first__tasck">
+                    <input type="checkbox" class="list__checkbox">
+                    <p class="checkbox__desc">Изучить основы JS</p>
+                    <button class="tasck__btn">Удалить</button>
+                    <button class="tasck__btn2">Выполнено</button>
+                        </li>
+                      <li class="second__tasck">
+                    <input type="checkbox" class="list__checkbox">
+                    <p id="tasck__btn2" class="checkbox__desc">Сверстать интерфейс веб-приложения</p>
+                    <button class="tasck__btn">Удалить</button>
+                    <button class="tasck__btn2">Выполнено</button>
+                        </li>
+                        <li class="third__tasck">
+                    <input type="checkbox" class="list__checkbox">
+                    <p id="tasck__btn2" class="checkbox__desc">Реализовать добавление и удаление задач</p>
+                    <button class="tasck__btn">Удалить</button>
+                    <button class="tasck__btn2">Выполнено</button>
+                        </li>
+                        <li class="four__tasck">
+                    <input type="checkbox" class="list__checkbox">
+                    <p id="tasck__btn2" class="checkbox__desc">Проверить валидные формы</p>
+                    <button class="tasck__btn">Удалить</button>
+                    <button class="tasck__btn2">Выполнено</button>   
+                        </li>
+                    </ul>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
